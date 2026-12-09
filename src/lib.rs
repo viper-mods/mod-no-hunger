@@ -1,4 +1,4 @@
-//! No Hunger Mod (`viper_no_hunger` v0.2.1): disables hunger, fatigue, overfed, sickness,
+//! No Hunger Mod (`viper_no_hunger` v0.2.2): disables hunger, fatigue, overfed, sickness,
 //! and stamina decay so your character stays well-fed and energized without micro-managing food.
 //!
 //! Default key (rebindable in VIper's Key Bindings tab or `mods/viper_no_hunger.toml`):
@@ -614,7 +614,7 @@ fn register(m: &mut Mod) {
             let mut st = s_start.borrow_mut();
             st.load(g);
             st.natives.ensure();
-            viper::log!("no-hunger v0.2.1 ready (enabled={})", st.enabled);
+            viper::log!("no-hunger v0.2.2 ready (enabled={})", st.enabled);
             if st.enabled {
                 st.apply_once(g, false, true);
             }
