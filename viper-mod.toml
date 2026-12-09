@@ -1,0 +1,7 @@
+# What the VIper marketplace needs to know about this mod. The version is the one in Cargo.toml.
+id = "no-hunger"
+dll = "viper_no_hunger.dll"
+name = "No Hunger"
+description = "Disables hunger decay and fatigue with a single clean No Hunger toggle and Instant Full Refill. Clears fatigue/overfed/sickness, locks body weight & regen attributes."
+license = "GPL-3.0-or-later"
+abi = 2
